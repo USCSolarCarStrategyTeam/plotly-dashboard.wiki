@@ -1,4 +1,4 @@
-JaneDoe is new to Strategy Team, and here is what he did for his first task on dashboard:
+JaneDoe is new to Strategy Team, and here is what she did for his first task on dashboard:
 - Fork original USC/dashboard to JaneDoe/dashboard;
 - Clone to local environment to have JaneDoe-macBook/dashboard with `remote` `origin` points to JaneDoe/dashboard on GitHub;
 - Add `remote` `upstream`, which points to USC/dashboard, to JaneDoe-macBook/dashboard;
@@ -7,7 +7,7 @@ JaneDoe is new to Strategy Team, and here is what he did for his first task on d
 
 #### Now JaneDoe had up-to-date JaneDoe/dashboard JaneDoe-macBook/dashboard
 
-- When he develops, he:
+- When she develops, she:
   - Branch to new branch named `aBranchName` in JaneDoe-macBook/dashboard;
   - Makes changes;
   - Merges into JaneDoe-macBook/dashboard/<targetBranch> (in most cases, targetBranch is master, make sure <targetBranch> is up-to-date with USC/dashboard);
