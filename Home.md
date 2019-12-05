@@ -1,3 +1,3 @@
 Welcome to the plotly-dashboard wiki!
 
-* [Workflow]()
+* [Workflow](https://github.com/USCSolarCarStrategyTeam/plotly-dashboard/wiki/Workflow)
