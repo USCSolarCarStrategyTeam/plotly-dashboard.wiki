@@ -11,4 +11,4 @@ JaneDoe is new to Strategy Team, and here is what she did for his first task on 
   - Branch to new branch named `aBranchName` in JaneDoe-macBook/dashboard;
   - Makes changes in `aBranchName` branch;
   - Merge `aBranchName` branch into JaneDoe-macBook/dashboard/<targetBranch> (in most cases, targetBranch is `master` branch, make sure <targetBranch> is up-to-date with USC/dashboard);
-  - Goes to GitHub and manually [create a pull request](https://github.com/USCSolarCarStrategyTeam/plotly-dashboard/pulls) on USC/dashboard Pull request tab (Google how to do that online)
+  - Goes to GitHub and manually [create a pull request](https://github.com/USCSolarCarStrategyTeam/plotly-dashboard/pulls) on USC/dashboard Pull request tab (Google how to do that online). Since it is merge across the forks, so please click **cross the forks** to find the source branch `JaneDoe/dashboard/master`.
